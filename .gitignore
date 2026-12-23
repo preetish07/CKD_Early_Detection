@@ -1,0 +1,61 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+env/
+.venv/
+spark_env/
+
+# ---- R ----
+.RData
+.Rhistory
+.Rproj.user/
+
+# ---- Office lock / temp files ----
+~$*
+*.tmp
+*.log
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Compiled / binaries ----
+*.exe
+*.o
+
+# ---- Archives ----
+*.zip
+*.rar
+*.tar
+*.7z
+
+# ---- Large model weights (small ones the apps need are kept on purpose) ----
+*.pth
+*.h5
+checkpoints/
+*.pt
+!**/outputs/CustomCNN_best.pt
+!**/outputs/EyeCNN_best.pt
+
+# ---- Large datasets / medical images ----
+*.nii
+
+BraTS2021_Training_Data/
+Data/
+**/data/fer/
+**/data/mrl_eye/
+**/data/okcupid_profiles.csv
+saved_faces/
+
+# ---- Local databases (contain app/session data) ----
+*.db
+*.sqlite
+*.sqlite3
